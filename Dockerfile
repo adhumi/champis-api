@@ -18,7 +18,7 @@
 # neuve de Python (pour 3.15 : `inflate64`, `pybcj`, `pyppmd`, tirés par `py7zr`, et `pyyaml`) :
 # l'étape `deps` les compile avec un compilateur qui ne va pas dans l'image finale, laquelle ne
 # reçoit que l'environnement `.venv` déjà construit.
-FROM python:3.15-slim-bookworm@sha256:96599df822d0e1c6bb700014a05c7f3c8cabc6e0f7ff3c4f9f69cee033b4b5d9 AS base
+FROM python:3.15-slim-bookworm@sha256:498829c717b1e59fc42f0e7865eafe4e04ca0f70a3769d4ae70ba218df54507c AS base
 
 # rasterio (pipeline : climatologie du sol et, lot BO4, terrain et tuiles sur le service
 # champis-jobs) embarque son GDAL mais pas libexpat ; l'API, elle, n'importe jamais rasterio.
